@@ -20,10 +20,12 @@
 		<dict>
 			<key>Arguments</key>
 			<dict>
-				<key>asset_regex</key>
-				<string>^Brave-.*\.dmg$</string>
-				<key>github_repo</key>
-				<string>%GITHUB_REPO%</string>
+			<key>asset_regex</key>
+			<string>^Brave-(?!.*-(Beta|Nightly)-).*\.dmg$</string>
+			<key>latest_only</key>
+			<true/>
+			<key>github_repo</key>
+			<string>%GITHUB_REPO%</string>
 			</dict>
 			<key>Processor</key>
 			<string>GitHubReleasesInfoProvider</string>
